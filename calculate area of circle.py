@@ -1,0 +1,7 @@
+# 1. Function to calculate the area of a circle
+
+def area_of_circle(radius):
+    return 3.14 * radius * radius
+
+r = float(input("Enter radius: "))
+print("Area of circle:", area_of_circle(r))
